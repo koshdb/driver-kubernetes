@@ -1,6 +1,6 @@
 [package]
 name = "kosh-driver-kubernetes"
-version = "0.6.5"
+version = "0.6.6"
 description = "Read-only Kubernetes adapter for Kosh"
 edition = "2024"
 authors = ["Amit Anand"]
